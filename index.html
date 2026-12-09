@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Respiración guiada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Respira</h1>
+
+    <section id="visual">
+      <svg id="figura" viewBox="0 0 200 200"></svg>
+      <p id="fase">Listo</p>
+      <p id="cuenta"></p>
+      <p id="guia">Siéntate cómodo y pulsa Empezar</p>
+    </section>
+
+    <section id="controles">
+      <button id="empezar">Empezar</button>
+      <button id="parar">Parar</button>
+    </section>
+
+    <details id="ajustes">
+      <summary>Ajustes</summary>
+      <div class="campos">
+        <label>Inhala (s) <input type="number" id="inhala" value="3" min="0"></label>
+        <label>Sostén (s) <input type="number" id="sosten1" value="3" min="0"></label>
+        <label>Exhala (s) <input type="number" id="exhala" value="3" min="0"></label>
+        <label>Sostén (s) <input type="number" id="sosten2" value="3" min="0"></label>
+        <label>Ciclos <input type="number" id="ciclos" value="5" min="1"></label>
+        <label>Figura
+          <select id="forma">
+            <option value="auto">Automática</option>
+            <option value="cuadrado">Cuadrado</option>
+            <option value="triangulo">Triángulo</option>
+            <option value="circulo">Círculo</option>
+          </select>
+        </label>
+      </div>
+    </details>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
